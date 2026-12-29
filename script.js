@@ -22,7 +22,7 @@ function action(label,key,href){const a=document.createElement('a');a.href=href;
 if(c.phone){action('전화','phone','tel:'+c.phone.replace(/[^+\d]/g,''));if(c.mobile)action('문자','message','sms:'+c.phone.replace(/[^+\d]/g,''));}
 if(c.email)action('이메일','mail','mailto:'+c.email);
 function detail(key,value){if(!value)return;const row=document.createElement('div');row.className='detail';const i=document.createElement('span');i.innerHTML=icon(key);row.append(i,document.createTextNode(value));$('detail-list').append(row);$('details').hidden=false;}
-detail('pin',c.address);detail('user',c.office);
+detail('phone',c.phone);detail('mail',c.email);detail('pin',c.address);detail('user',c.office);
 function link(label,url){try{const u=new URL(url);if(!['https:','http:'].includes(u.protocol))return;const a=document.createElement('a');a.className='link';a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';a.innerHTML='<span>'+icon('link')+'</span>';a.append(document.createTextNode(label));$('links').append(a);$('links-section').hidden=false;}catch{}}
 if(c.website)link('홈페이지',c.website);
 (c.links||[]).forEach(x=>link(x.label,x.url));
@@ -34,4 +34,5 @@ $('share').onclick=async()=>{if(navigator.share){try{await navigator.share({titl
 $('qr-open').onclick=()=>{try{CardQR.draw($('qr-canvas'),url);$('qr-save').href=$('qr-canvas').toDataURL('image/png');$('qr-dialog').showModal();}catch(e){status(e.message);}};
 $('close').onclick=()=>$('qr-dialog').close();
 $('qr-dialog').addEventListener('click',e=>{if(e.target===$('qr-dialog'))$('qr-dialog').close();});
+
 
