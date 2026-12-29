@@ -8,7 +8,8 @@ window.CARD = {
   email: "choyn@ikw.ac.kr",
   address: "",
   office: "8호관 514호",
-  website: "https://www.ikw.ac.kr/ot/page/3059/2005.tc",
-  portrait: "assets/portrait.png",
+  website: "https://www.ikw.ac.kr/ot/page/3064/2000.tc",
+  portrait: "assets/portrait-cartoon.png",
   links: []
 };
+

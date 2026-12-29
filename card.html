@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20314a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="조영남 교수 | 온라인 명함">
+  <meta property="og:description" content="경운대학교 작업치료학과 연락처">
+  <meta property="og:image" content="https://choyn-hue.github.io/digital-card/assets/share.png">
+  <meta property="og:url" content="https://choyn-hue.github.io/digital-card/card.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <title>조영남 교수 | 연락처</title>
+  <script defer src="card-data.js"></script>
+  <script defer src="qr.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="detail-page">
+  <main class="detail-shell">
+    <a class="back-link" href="index.html">← 명함 표지</a>
+    <article class="profile-card" aria-labelledby="name">
+      <header class="profile-header">
+        <div class="profile-text">
+          <p id="organization" class="organization"></p>
+          <h1 id="name"></h1>
+          <p id="english" class="english"></p>
+          <p id="role" class="role"></p>
+        </div>
+        <div id="portrait-wrap" class="profile-portrait"><img id="portrait" src="assets/portrait-cartoon.png" alt="" width="150" height="150"></div>
+      </header>
+      <div class="profile-content">
+        <a class="primary save-contact" id="save" download="contact.vcf" href="contact.vcf"><span data-icon="save"></span> 연락처 저장하기</a>
+        <details class="save-help"><summary>연락처 저장 방법</summary><p>파일을 연 뒤 아이폰은 ‘새로운 연락처 생성’, 안드로이드는 연락처 앱의 ‘가져오기’를 선택하세요.</p></details>
+        <div class="quick-actions">
+          <a id="call-action"><span data-icon="phone"></span><span>전화</span></a>
+          <a id="email-action"><span data-icon="mail"></span><span>이메일</span></a>
+          <button id="share"><span data-icon="share"></span><span>명함 공유</span></button>
+          <button id="qr-open"><span data-icon="qr"></span><span>QR 코드</span></button>
+        </div>
+        <div id="detail-list" class="contact-list"></div>
+        <div id="links" class="contact-list"></div>
+        <button class="copy-button" id="copy"><span data-icon="copy"></span> 명함 URL 복사</button>
+        <p id="status" role="status" aria-live="polite"></p>
+        <details class="help"><summary>홈 화면에 추가하기</summary><p>아이폰은 Safari의 공유 버튼에서 ‘홈 화면에 추가’를 선택하세요. 안드로이드는 Chrome 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p></details>
+      </div>
+    </article>
+  </main>
+  <dialog id="qr-dialog" aria-labelledby="qr-title">
+    <div class="dialog-head"><h2 id="qr-title">명함 QR코드</h2><button id="close" aria-label="닫기">×</button></div>
+    <canvas id="qr-canvas" width="410" height="410" aria-label="명함 주소 QR코드"></canvas>
+    <p class="qr-hint">카메라로 스캔해 명함을 열 수 있습니다.</p>
+    <a class="primary" id="qr-save" download="digital-card-qr.png">QR 이미지 저장</a>
+  </dialog>
+</body>
+</html>

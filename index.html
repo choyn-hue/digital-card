@@ -3,55 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f6f8">
-  <meta name="description" content="온라인 디지털 명함">
+  <meta name="theme-color" content="#20314a">
+  <meta name="description" content="조영남 교수 온라인 명함">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="조영남 교수 | 디지털 명함">
-  <meta property="og:description" content="연락처를 저장하고 명함을 공유하세요.">
+  <meta property="og:title" content="조영남 교수 | 온라인 명함">
+  <meta property="og:description" content="경운대학교 작업치료학과 · 명함을 눌러 연락처를 확인하세요.">
   <meta property="og:image" content="https://choyn-hue.github.io/digital-card/assets/share.png">
   <meta property="og:url" content="https://choyn-hue.github.io/digital-card/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
-  <title>디지털 명함</title>
-  <script defer src="card-data.js"></script>
-  <script defer src="qr.js"></script>
-  <script defer src="script.js"></script>
+  <title>조영남 교수 | 온라인 명함</title>
 </head>
-<body>
-  <main class="shell">
-    <div class="topline"><span class="brand-mark" aria-hidden="true"></span><span>Digital business card</span></div>
-    <article class="card" aria-labelledby="name">
-      <div class="hero">
-        <div class="portrait-wrap" id="portrait-wrap" hidden><img id="portrait" alt="" width="140" height="140"></div>
-        <p class="eyebrow">CONTACT PROFILE</p>
-        <h1 id="name"></h1>
-        <p class="english" id="english" hidden></p>
-        <p class="role" id="role"></p>
-      </div>
-      <div class="content">
-        <a class="primary" id="save" download="contact.vcf" href="contact.vcf"><span data-icon="save"></span> 연락처 저장</a>
-        <div class="actions" id="actions"></div>
-        <section id="details" hidden><h2>정보</h2><div id="detail-list"></div></section>
-        <section id="links-section" hidden><h2>연결</h2><div id="links"></div></section>
-      </div>
-    </article>
-    <div class="sharebar">
-      <button id="share"><span data-icon="share"></span> 명함 공유</button>
-      <button id="copy"><span data-icon="copy"></span> URL 복사</button>
-      <button id="qr-open"><span data-icon="qr"></span> QR코드</button>
-    </div>
-    <p id="status" role="status" aria-live="polite"></p>
-    <details class="help"><summary>홈 화면에 추가하기</summary><p>아이폰은 Safari의 공유 버튼에서 ‘홈 화면에 추가’를 선택하세요. 안드로이드는 Chrome 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p></details>
+<body class="cover-page">
+  <main class="cover-shell">
+    <p class="cover-label">온라인 명함</p>
+    <a class="cover-card" href="card.html" aria-label="조영남 교수 명함 상세 보기">
+      <div class="cover-art"><img src="assets/portrait-cartoon.png" alt="조영남 교수 만화풍 프로필" width="400" height="400"></div>
+      <div class="cover-caption"><strong>조영남 교수</strong><span>경운대학교 작업치료학과</span></div>
+      <div class="cover-cta">명함 내용 보기 <span aria-hidden="true">→</span></div>
+    </a>
+    <p class="cover-hint">명함을 누르면 연락처를 확인할 수 있습니다.</p>
   </main>
-  <dialog id="qr-dialog" aria-labelledby="qr-title">
-    <div class="dialog-head"><h2 id="qr-title">명함 QR코드</h2><button id="close" aria-label="닫기">×</button></div>
-    <canvas id="qr-canvas" width="410" height="410" aria-label="명함 주소 QR코드"></canvas>
-    <p class="qr-hint">카메라로 스캔해 명함을 열 수 있습니다.</p>
-    <a class="primary" id="qr-save" download="digital-card-qr.png">QR 이미지 저장</a>
-  </dialog>
 </body>
 </html>
-
-
