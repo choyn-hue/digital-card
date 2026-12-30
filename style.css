@@ -38,7 +38,7 @@ h1{font-size:clamp(30px,8vw,42px);letter-spacing:-.05em;line-height:1.15;margin:
 .save-help,.help{text-align:center;font-size:13px;color:var(--muted);margin:14px 0}
 summary{cursor:pointer}
 .save-help p,.help p{margin:8px 0;text-align:left}
-.quick-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px 0 19px;border-bottom:1px solid var(--line)}
+.quick-actions{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:8px 0 19px;border-bottom:1px solid var(--line)}
 .quick-actions a,.quick-actions button{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;border:0;background:none;color:var(--ink);font-size:13px;font-weight:650;padding:4px 0}
 .quick-actions a span:first-child,.quick-actions button span:first-child{display:grid;place-items:center;width:46px;height:46px;background:var(--soft);border-radius:50%}
 .contact-list{margin-top:12px}
